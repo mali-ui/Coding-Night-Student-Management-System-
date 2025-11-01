@@ -1,0 +1,2 @@
+id,name,age,grade,marks,cnic
+41302,ali,28,A,100,4130261514741
